@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Lab5.TeamsData/Lab5.TeamsData.csproj" />
+  <Project Path="Lab5.TeamsMAUI/Lab5.TeamsMAUI.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>

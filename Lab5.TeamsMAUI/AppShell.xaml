@@ -1,0 +1,18 @@
+<Shell
+    x:Class="Lab5.TeamsMAUI.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:Lab5.TeamsMAUI"
+    Title="Lab5.TeamsMAUI">
+
+    <TabBar>
+        <ShellContent Title="Komandas"
+                      ContentTemplate="{DataTemplate local:MainPage}"
+                      Route="MainPage" />
+
+        <ShellContent Title="Spēlētāji"
+                      ContentTemplate="{DataTemplate local:PlayersPage}"
+                      Route="PlayersPage" />
+    </TabBar>
+
+</Shell>
